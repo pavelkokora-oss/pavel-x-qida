@@ -68,7 +68,6 @@ a:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
 .join { border:1.5px solid var(--green); border-radius:16px; padding:34px 28px 36px; text-align:center; }
 .join .lockup { justify-content:center; margin-bottom:20px; }
 .join p { font-size:clamp(20px,2.1vw,25px); line-height:1.35; }
-.join p + p { margin-top:14px; font-size:19px; }
 .join strong { font-weight:500; color:var(--green); }
 
 .sell { background:var(--green); color:#fff; padding:76px 0; }
@@ -88,11 +87,10 @@ a:focus-visible { outline:2px solid var(--green); outline-offset:3px; }
 .cvline { margin-top:26px; }
 .cvline a { font-weight:700; color:var(--green); }
 
-.cta { background:var(--mint); padding:84px 0 56px; }
+.cta { background:var(--mint); padding:84px 0; }
 .cta .wrap { display:grid; grid-template-columns:1fr 280px; gap:48px; align-items:center; }
 .cta h2 { font-size:clamp(38px,5vw,60px); }
 .cta img { width:280px; height:280px; border-radius:16px; object-fit:cover; display:block; }
-footer { background:var(--mint); padding:0 0 34px; font-size:14px; color:#5b6664; }
 
 @media (max-width:860px) {
   body { font-size:17px; }
@@ -109,7 +107,7 @@ footer { background:var(--mint); padding:0 0 34px; font-size:14px; color:#5b6664
   .sell .wrap { grid-template-columns:1fr; gap:30px; }
   .recent { grid-template-columns:1fr 1fr; gap:22px; margin-bottom:50px; }
   .row { grid-template-columns:92px 1fr; gap:12px; }
-  .cta { padding-top:62px; }
+  .cta { padding:62px 0; }
   .cta .wrap { grid-template-columns:1fr; gap:36px; }
   .cta img { width:210px; height:210px; }
 }
@@ -122,7 +120,7 @@ footer { background:var(--mint); padding:0 0 34px; font-size:14px; color:#5b6664
   <div class="hero-grid">
     <div>
       <a class="pill" href="https://qida.teamtailor.com/jobs/8702163-director-of-new-business-and-expansion" target="_blank" rel="noopener">Re: Director of New Business and Expansion ↗</a><span class="pill">Based in Barcelona</span>
-      <h1>Hi, Oriol!<br>I'm Pavel.</h1>
+      <h1>Hi, I'm Pavel.</h1>
       <p class="say">I've launched businesses from zero, scaled two and closed one of my own.</p>
       <p class="say">That's the job you described. Let's talk! :)</p>
       <div class="btns"><a class="btn" href="#match">See what I've done ↓</a><a class="btn ghost" href="Pavel_Kokora_CV.pdf" target="_blank" rel="noopener">My CV (PDF)</a></div>
@@ -143,24 +141,24 @@ footer { background:var(--mint); padding:0 0 34px; font-size:14px; color:#5b6664
   <h2>Launch. Scale. Close.<br>I've done all three.</h2>
   <div class="cols">
     <div class="col"><h3>Launch</h3>
-      <article class="card"><div class="head"><span>Marketing agency</span><span class="tag">B2B</span></div>
-        <p class="who">Founder · 2021</p>
-        <p class="num">$40K+ revenue<br>in year one</p>
-        <p class="txt">50%+ margin, 15+ projects.</p></article>
       <article class="card"><div class="head"><a href="https://praktika.ai/" target="_blank" rel="noopener">Praktika.ai ↗</a><span class="tag">B2C</span></div>
         <p class="who">AI language tutor<br>First employee, product manager<br>2021–2023</p>
         <p class="num">$55M ARR today</p>
         <p class="txt">I joined as employee #1. From idea to both app stores in 4 months.</p></article>
+      <article class="card"><div class="head"><span>Marketing agency</span><span class="tag">B2B</span></div>
+        <p class="who">Founder · 2021</p>
+        <p class="num">$40K+ revenue<br>in year one</p>
+        <p class="txt">50%+ margin, 15+ projects.</p></article>
     </div>
     <div class="col scale"><h3>Scale</h3>
-      <article class="card"><div class="head"><a href="https://eqvanta.com/" target="_blank" rel="noopener">Eqvanta ↗</a><span class="tag">B2C</span></div>
-        <p class="who">Online lending, Vietnam<br>Head of Product · 2023–2024</p>
-        <p class="num">Loss → +$200K/mo<br>EBITDA</p>
-        <p class="txt">In 11 months, by growing loan renewals 12% → 17%.</p></article>
       <article class="card"><div class="head"><a href="https://algonova.com/" target="_blank" rel="noopener">Algonova ↗</a><span class="tag">B2C</span></div>
         <p class="who">Kids' EdTech, 5 countries<br>Product Lead → Head of LatAm<br>2025–2026</p>
         <p class="num">First-sale payback<br>0.8 → 1.1</p>
         <p class="txt">Monthly revenue grew 5x, <span class="nw">$40K → $200K</span>, in a year.</p></article>
+      <article class="card"><div class="head"><a href="https://eqvanta.com/" target="_blank" rel="noopener">Eqvanta ↗</a><span class="tag">B2C</span></div>
+        <p class="who">Online lending, Vietnam<br>Head of Product · 2023–2024</p>
+        <p class="num">Loss → +$200K/mo<br>EBITDA</p>
+        <p class="txt">In 11 months, by growing loan renewals 12% → 17%.</p></article>
     </div>
     <div class="col close"><h3>Close</h3>
       <article class="card"><div class="head"><a href="https://galeai-app.github.io/" target="_blank" rel="noopener">GaleAI ↗</a><span class="tag">B2B</span></div>
@@ -174,7 +172,6 @@ footer { background:var(--mint); padding:0 0 34px; font-size:14px; color:#5b6664
   <div class="join">
     <div class="lockup"><span>Pavel</span><i>×</i><img src="logos/qida.png" alt="Qida"></div>
     <p><strong>New businesses, B2B and B2C. From the first idea to maturity.</strong></p>
-    <p>Health and social care is new to me. Launching, selling and scaling aren't.</p>
   </div>
 </div></section>
 
@@ -199,10 +196,9 @@ footer { background:var(--mint); padding:0 0 34px; font-size:14px; color:#5b6664
 </div></section>
 
 <section class="cta" id="contact"><div class="wrap">
-  <div><h2>So, Oriol, shall we talk for <span class="nw">15 minutes? :)</span></h2>
+  <div><h2>So, shall we talk for <span class="nw">15 minutes? :)</span></h2>
   <div class="btns"><a class="btn ghost" href="mailto:pavel.kokora@gmail.com">Email me</a><a class="btn ghost" href="https://t.me/pavelkokora" target="_blank" rel="noopener">Telegram</a><a class="btn ghost" href="https://www.linkedin.com/in/pavel-kokora/" target="_blank" rel="noopener">LinkedIn</a><a class="btn ghost" href="Pavel_Kokora_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a></div></div>
   <img src="pavel-cta.jpg" alt="Pavel Kokora">
 </div></section>
-<footer><div class="wrap">A personal application page made by Pavel for the Director of New Business and Expansion role. Styled after Qida's public website; not made, affiliated with or endorsed by Qida.</div></footer>
 </body>
 </html>
